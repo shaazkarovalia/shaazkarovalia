@@ -88,17 +88,6 @@
 | **[Spenzo](https://spenzo.up.railway.app)** | Personal and family expense tracker with vision-LLM receipt scanning | Flutter, Dart, Groq Vision |
 | **Biometric SDKs** | Facial liveness and touchless fingerprint SDKs for iOS and Android, used for remote KYC | Swift, Java, OpenCV |
 
-## GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shaazkarovalia&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaazkarovalia&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=shaazkarovalia&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shaaz-ali-361280230/)
