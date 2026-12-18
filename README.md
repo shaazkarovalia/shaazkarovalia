@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Shaaz Ali 👋</h1>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shaazkarovalia/shaazkarovalia/main/typing.svg" alt="Software Engineer / AI Engineer" />
+  <img src="https://raw.githubusercontent.com/shaazkarovalia/shaazkarovalia/main/typing.gif" width="520" alt="Software Engineer / AI Engineer" />
 </p>
 
 <p align="center">
